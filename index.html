@@ -1,43 +1,18 @@
 <!DOCTYPE html>
-<html lang="en-IE">
+<html lang="en-NZ">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>EcoRetrofit24 | Energy retrofits for commercial buildings</title>
-  <meta name="description" content="EcoRetrofit24 plans energy upgrades for commercial buildings: energy audits, costed upgrade plans, help with SEAI grants and tax relief, and project management through to handover." />
+  <title>Retrofit Estimate NZ | Portfolio project by Waqar Lund</title>
+  <meta name="description" content="A demonstration tool that estimates energy retrofit costs, savings, payback and carbon for New Zealand commercial buildings. Portfolio project by Waqar Lund." />
   <meta name="theme-color" content="#12302A" />
-  <link rel="canonical" href="https://tebaiwaqar-design.github.io/ecotech-website/" />
-
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="EcoRetrofit24" />
-  <meta property="og:title" content="EcoRetrofit24 | Take your building from D to A" />
-  <meta property="og:description" content="Energy audits, costed upgrade plans and funding support for commercial buildings." />
-  <meta property="og:url" content="https://tebaiwaqar-design.github.io/ecotech-website/" />
-  <meta property="og:image" content="https://tebaiwaqar-design.github.io/ecotech-website/og-image.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta name="twitter:card" content="summary_large_image" />
-
+  <meta property="og:title" content="Retrofit Estimate NZ | Portfolio project by Waqar Lund" />
+  <meta property="og:description" content="Estimates energy retrofit costs, savings, payback and carbon for New Zealand commercial buildings." />
   <link rel="icon" href="icon.svg" type="image/svg+xml" />
-  <link rel="icon" href="icon-32.png" sizes="32x32" type="image/png" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet" />
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "EcoRetrofit24",
-    "description": "Energy audits, costed upgrade plans and funding support for commercial buildings.",
-    "url": "https://tebaiwaqar-design.github.io/ecotech-website/",
-    "email": "tebaiwaqar@gmail.com",
-    "founder": { "@type": "Person", "name": "Waqar Lund" }
-  }
-  </script>
-
   <style>
     :root {
       --paper: #F2F5F3;
@@ -205,8 +180,8 @@
     .ladder-caption { margin-top: 20px; font-size: 14px; color: var(--muted); max-width: 34em; }
     @keyframes band-in { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: none; } }
     @keyframes climb {
-      0% { transform: translateY(150px); opacity: 0; }
-      18% { transform: translateY(150px); opacity: 1; }
+      0% { transform: translateY(100px); opacity: 0; }
+      18% { transform: translateY(100px); opacity: 1; }
       100% { transform: none; opacity: 1; }
     }
 
@@ -454,19 +429,18 @@
       .ber, .marker-now, .marker-target { animation: none; }
       .btn, .input, .chip { transition: none; }
     }
+    .demo-note { background: var(--ink); color: #fff; padding: 10px var(--gutter); text-align: center; font-size: 15px; line-height: 1.4; }
+    .hero h1 { max-width: 12ch; }
+    .figure dd { white-space: nowrap; }
+    @media (max-width: 520px) { .brand-name { font-size: 16px; white-space: nowrap; font-stretch: 105%; } .topbar-inner { gap: 10px; } }
   </style>
 </head>
 <body>
   <div id="root">
-    <noscript>
-      <div class="boot">
-        <p><strong>EcoRetrofit24</strong> plans energy upgrades for commercial buildings. This site needs JavaScript. To get in touch, email <a href="mailto:tebaiwaqar@gmail.com">tebaiwaqar@gmail.com</a>.</p>
-      </div>
-    </noscript>
+    <noscript><div class="boot"><p><strong>Retrofit Estimate NZ</strong> is a portfolio project by Waqar Lund. This site needs JavaScript.</p></div></noscript>
   </div>
-
   <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin defer></script>
   <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin defer></script>
-  <script src="app.js?v=20261027a" defer></script>
+  <script src="app.js?v=20261221b" defer></script>
 </body>
 </html>
